@@ -1,0 +1,524 @@
+/* =========================================================
+   STYLES.CSS — DESAIN PIXEL RETRO KONTRAS TINGGI
+   Seluruh kotak dan teks dipastikan tajam & nyaman dibaca mata
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root {
+    --bg-gold: #FBB02D;
+    --card-cream: #FFFDF8;
+    --bevel-light: #EAE5DA;
+    --bevel-dark: #CEC7B8;
+    --slate-dark: #323642;
+    --slate-bevel: #4A5060;
+    --slate-shadow: #20232B;
+    --pixel-black: #121318;
+    --pixel-red: #D93025;
+    --pixel-crimson: #B91C1C;
+    --pixel-orange: #F59E28;
+    --pixel-yellow: #FFE066;
+    --text-dark: #121318;
+    --text-light: #FFFFFF;
+}
+
+/* Latar Utama Kuning-Keemasan dengan Pola Geometris Halus */
+.stApp {
+    background-color: var(--bg-gold) !important;
+    background-image:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.14) 25%, transparent 25%),
+        linear-gradient(225deg, rgba(255, 255, 255, 0.14) 25%, transparent 25%),
+        linear-gradient(45deg, rgba(225, 135, 0, 0.13) 25%, transparent 25%),
+        linear-gradient(315deg, rgba(225, 135, 0, 0.13) 25%, var(--bg-gold) 25%);
+    background-position: 32px 0, 32px 0, 0 0, 0 0;
+    background-size: 64px 64px;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    color: var(--text-dark) !important;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+header[data-testid="stHeader"] button,
+button[data-testid="stExpandSidebarButton"],
+button[data-testid="baseButton-headerNoPadding"] {
+    color: var(--pixel-black) !important;
+    background: var(--card-cream) !important;
+    border: 2px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+}
+
+header[data-testid="stHeader"] svg,
+button[data-testid="stExpandSidebarButton"] svg {
+    fill: var(--pixel-black) !important;
+    color: var(--pixel-black) !important;
+}
+
+.block-container {
+    padding-top: 1.5rem !important;
+    padding-bottom: 2.5rem !important;
+}
+
+/* =========================================================
+   BANNER UTAMA (.banner) -> PAPAN NAMA PIXEL STUDIO
+   ========================================================= */
+.banner {
+    background: var(--card-cream) !important;
+    border: 6px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+    box-shadow:
+        inset 0 7px 0 var(--bevel-light),
+        inset 0 -8px 0 var(--bevel-dark),
+        inset 7px 0 0 var(--bevel-light),
+        inset -7px 0 0 var(--bevel-dark),
+        0 8px 0 rgba(18, 19, 24, 0.22) !important;
+    padding: 1.6rem 2rem !important;
+    margin-bottom: 1.5rem !important;
+}
+
+.banner small {
+    display: inline-block;
+    background: var(--slate-dark) !important;
+    color: var(--pixel-yellow) !important;
+    border: 3px solid var(--pixel-black);
+    box-shadow: inset 0 2px 0 var(--slate-bevel), inset 0 -2px 0 var(--slate-shadow);
+    font-family: 'Silkscreen', monospace !important;
+    font-size: 0.76rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    opacity: 1 !important;
+    padding: 0.28rem 0.8rem;
+    margin-bottom: 0.7rem;
+}
+
+.banner h1 {
+    font-family: 'Press Start 2P', monospace !important;
+    font-size: 1.65rem !important;
+    line-height: 1.45 !important;
+    color: var(--pixel-red) !important;
+    text-shadow:
+        -2px -2px 0 var(--pixel-black),
+         2px -2px 0 var(--pixel-black),
+        -2px  2px 0 var(--pixel-black),
+         2px  2px 0 var(--pixel-black),
+         0px  4px 0 var(--pixel-black) !important;
+    margin: 0.25rem 0 0.8rem 0 !important;
+}
+
+.banner p {
+    background: var(--slate-dark) !important;
+    color: var(--text-light) !important;
+    border: 4px solid var(--pixel-black);
+    box-shadow:
+        inset 0 3px 0 var(--slate-bevel),
+        inset 0 -3px 0 var(--slate-shadow);
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 0.92rem !important;
+    line-height: 1.55 !important;
+    opacity: 1 !important;
+    padding: 0.65rem 1rem;
+    margin: 0 !important;
+}
+
+/* =========================================================
+   CAPTION & SUBHEADER HALAMAN UTAMA
+   ========================================================= */
+div[data-testid="stCaptionContainer"],
+div[data-testid="stCaptionContainer"] p {
+    font-family: 'Silkscreen', monospace !important;
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+    color: var(--pixel-black) !important;
+    opacity: 1 !important;
+    letter-spacing: 0.08em !important;
+    margin-bottom: 0.2rem !important;
+}
+
+.main h3 {
+    display: inline-block;
+    background: var(--card-cream) !important;
+    border: 4px solid var(--pixel-black) !important;
+    box-shadow:
+        inset 0 4px 0 var(--bevel-light),
+        inset 0 -4px 0 var(--bevel-dark),
+        0 4px 0 rgba(18, 19, 24, 0.18) !important;
+    font-family: 'Press Start 2P', monospace !important;
+    font-size: 0.96rem !important;
+    line-height: 1.45 !important;
+    color: var(--pixel-red) !important;
+    text-shadow:
+        -1.5px -1.5px 0 var(--pixel-black),
+         1.5px -1.5px 0 var(--pixel-black),
+        -1.5px  1.5px 0 var(--pixel-black),
+         1.5px  1.5px 0 var(--pixel-black) !important;
+    padding: 0.55rem 1rem !important;
+    margin-top: 0.25rem !important;
+    margin-bottom: 0.75rem !important;
+}
+
+/* =========================================================
+   KARTU METRIK (Latar Krem + Teks Hitam & Merah Tua)
+   ========================================================= */
+div[data-testid="stMetric"],
+div[data-testid="metric-container"] {
+    background: var(--card-cream) !important;
+    border: 5px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+    box-shadow:
+        inset 0 6px 0 var(--bevel-light),
+        inset 0 -7px 0 var(--bevel-dark),
+        inset 6px 0 0 var(--bevel-light),
+        inset -6px 0 0 var(--bevel-dark),
+        0 6px 0 rgba(18, 19, 24, 0.18) !important;
+    padding: 1rem 1.15rem !important;
+}
+
+div[data-testid="stMetricLabel"],
+div[data-testid="stMetricLabel"] * {
+    font-family: 'Silkscreen', monospace !important;
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+    color: var(--pixel-crimson) !important;
+    opacity: 1 !important;
+    text-transform: uppercase;
+}
+
+div[data-testid="stMetricValue"],
+div[data-testid="stMetricValue"] * {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 1.42rem !important;
+    font-weight: 800 !important;
+    color: var(--pixel-black) !important;
+    opacity: 1 !important;
+}
+
+/* =========================================================
+   ALERT / KOTAK INFO (st.info, st.success, st.warning, st.error)
+   PERBAIKAN UTAMA: Target wrapper luar & dalam (baseweb="notification"
+   & stAlertContainer) dengan latar KREM TERANG + TEKS HITAM PEKAT!
+   ========================================================= */
+div[data-testid="stAlert"] {
+    background: var(--card-cream) !important;
+    border: 5px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+    box-shadow:
+        inset 0 5px 0 var(--bevel-light),
+        inset 0 -6px 0 var(--bevel-dark),
+        0 6px 0 rgba(18, 19, 24, 0.18) !important;
+    padding: 0 !important;
+    margin: 0.65rem 0 1.15rem 0 !important;
+}
+
+div[data-testid="stAlert"] > div,
+div[data-testid="stAlertContainer"],
+div[data-baseweb="notification"] {
+    background-color: var(--card-cream) !important;
+    color: var(--pixel-black) !important;
+    border: none !important;
+    border-radius: 0 !important;
+}
+
+/* Seluruh teks di dalam kotak info/success/warning hitam pekat & font jelas */
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span,
+div[data-testid="stAlert"] div,
+div[data-testid="stAlert"] li {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 0.92rem !important;
+    font-weight: 600 !important;
+    line-height: 1.55 !important;
+    color: var(--pixel-black) !important;
+    opacity: 1 !important;
+}
+
+/* Kata tebal (seperti ARIMA(2, 1, 0) & 80:20) berwarna merah tua tegas */
+div[data-testid="stAlert"] strong,
+div[data-testid="stAlert"] b {
+    font-weight: 800 !important;
+    color: var(--pixel-crimson) !important;
+}
+
+/* Kode seperti `model_arima_jisdor.pkl` jelas terbaca */
+div[data-testid="stAlert"] code {
+    font-family: 'Silkscreen', monospace !important;
+    font-size: 0.78rem !important;
+    font-weight: 700 !important;
+    background-color: #EAE5DA !important;
+    color: var(--pixel-black) !important;
+    border: 2px solid var(--pixel-black) !important;
+    padding: 0.12rem 0.4rem !important;
+    border-radius: 0 !important;
+}
+
+div[data-testid="stAlert"] svg {
+    fill: var(--pixel-crimson) !important;
+    color: var(--pixel-crimson) !important;
+}
+
+/* =========================================================
+   4 TAB VISUALISASI (Latar langsung pada tiap tombol tab)
+   ========================================================= */
+div[data-baseweb="tab-list"] {
+    background: var(--slate-dark) !important;
+    border: 5px solid var(--pixel-black) !important;
+    box-shadow:
+        inset 0 4px 0 var(--slate-bevel),
+        inset 0 -4px 0 var(--slate-shadow),
+        0 5px 0 rgba(18, 19, 24, 0.18) !important;
+    padding: 0.4rem 0.5rem !important;
+    gap: 0.45rem !important;
+    border-radius: 0 !important;
+    margin-bottom: 0.85rem !important;
+}
+
+button[data-baseweb="tab"] {
+    background-color: var(--slate-dark) !important;
+    border: 3px solid transparent !important;
+    border-radius: 0 !important;
+    padding: 0.45rem 0.9rem !important;
+}
+
+button[data-baseweb="tab"],
+button[data-baseweb="tab"] p,
+button[data-baseweb="tab"] span,
+button[data-baseweb="tab"] div {
+    font-family: 'Silkscreen', monospace !important;
+    font-weight: 700 !important;
+    font-size: 0.82rem !important;
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+button[data-baseweb="tab"]:hover,
+button[data-baseweb="tab"]:hover p,
+button[data-baseweb="tab"]:hover span {
+    color: var(--pixel-yellow) !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    background-color: var(--card-cream) !important;
+    border: 3px solid var(--pixel-black) !important;
+    box-shadow: inset 0 -3px 0 var(--bevel-dark) !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"],
+button[data-baseweb="tab"][aria-selected="true"] p,
+button[data-baseweb="tab"][aria-selected="true"] span,
+button[data-baseweb="tab"][aria-selected="true"] div {
+    color: var(--pixel-crimson) !important;
+}
+
+div[data-baseweb="tab-highlight"],
+div[data-baseweb="tab-border"] {
+    display: none !important;
+}
+
+/* =========================================================
+   BINGKAI PIXEL UNTUK PLOTLY, MATPLOTLIB & DATAFRAME
+   ========================================================= */
+div[data-testid="stPlotlyChart"],
+div[data-testid="stImage"],
+div[data-testid="stDataFrame"] {
+    background: var(--card-cream) !important;
+    border: 5px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+    box-shadow:
+        inset 0 6px 0 var(--bevel-light),
+        inset 0 -7px 0 var(--bevel-dark),
+        inset 6px 0 0 var(--bevel-light),
+        inset -6px 0 0 var(--bevel-dark),
+        0 6px 0 rgba(18, 19, 24, 0.18) !important;
+    padding: 0.85rem !important;
+}
+
+/* =========================================================
+   SIDEBAR & SEMUA WIDGET INPUT (Latar Terang -> Teks Hitam Pekat)
+   ========================================================= */
+section[data-testid="stSidebar"] {
+    background-color: var(--card-cream) !important;
+    border-right: 5px solid var(--pixel-black) !important;
+    box-shadow: inset -6px 0 0 var(--bevel-dark) !important;
+}
+
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] small,
+section[data-testid="stSidebar"] div[data-testid="stMarkdownContainer"],
+section[data-testid="stSidebar"] div[data-testid="stSliderTickBarMin"],
+section[data-testid="stSidebar"] div[data-testid="stSliderTickBarMax"],
+section[data-testid="stSidebar"] div[data-testid="stThumbValue"] {
+    color: var(--pixel-black) !important;
+    opacity: 1 !important;
+}
+
+section[data-testid="stSidebar"] label p {
+    font-family: 'Silkscreen', monospace !important;
+    font-size: 0.76rem !important;
+    font-weight: 700 !important;
+}
+
+/* Heading h3 di Sidebar */
+section[data-testid="stSidebar"] h3 {
+    background: var(--slate-dark) !important;
+    border: 4px solid var(--pixel-black) !important;
+    box-shadow:
+        inset 0 3px 0 var(--slate-bevel),
+        inset 0 -3px 0 var(--slate-shadow) !important;
+    padding: 0.45rem 0.7rem !important;
+    margin-bottom: 0.65rem !important;
+}
+
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] h3 * {
+    font-family: 'Silkscreen', monospace !important;
+    font-size: 0.92rem !important;
+    color: var(--pixel-yellow) !important;
+    text-shadow: 2px 2px 0 var(--pixel-black) !important;
+}
+
+/* File Uploader di Sidebar */
+div[data-testid="stFileUploader"] section {
+    background: #FFF7E6 !important;
+    border: 3px dashed var(--pixel-black) !important;
+    border-radius: 0 !important;
+}
+
+div[data-testid="stFileUploader"] section *,
+div[data-testid="stFileUploaderFile"] * {
+    color: var(--pixel-black) !important;
+}
+
+div[data-testid="stFileUploader"] section button {
+    background: #FFFFFF !important;
+    color: var(--pixel-black) !important;
+    border: 3px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+    font-family: 'Silkscreen', monospace !important;
+    font-size: 0.75rem !important;
+}
+
+/* Selectbox, NumberInput & Textarea */
+div[data-baseweb="select"] > div,
+div[data-baseweb="input"],
+div[data-baseweb="base-input"],
+div[data-testid="stNumberInputContainer"],
+textarea {
+    background-color: #FFFFFF !important;
+    color: var(--pixel-black) !important;
+    border: 3px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+}
+
+div[data-testid="stNumberInputContainer"] div[data-baseweb="input"],
+div[data-testid="stNumberInputContainer"] div[data-baseweb="base-input"] {
+    border: none !important;
+}
+
+div[data-baseweb="select"] *,
+input,
+textarea {
+    color: var(--pixel-black) !important;
+    -webkit-text-fill-color: var(--pixel-black) !important;
+    font-weight: 700 !important;
+}
+
+div[data-baseweb="select"] svg {
+    fill: var(--pixel-black) !important;
+}
+
+/* Dropdown Popover (80:20, 70:30, 90:10) */
+div[data-baseweb="popover"] ul,
+div[data-baseweb="menu"],
+ul[data-testid="stSelectboxVirtualDropdown"] {
+    background-color: #FFFFFF !important;
+    border: 3px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+}
+
+div[data-baseweb="popover"] li,
+div[data-baseweb="popover"] li *,
+li[role="option"],
+li[role="option"] * {
+    background-color: #FFFFFF !important;
+    color: var(--pixel-black) !important;
+    font-weight: 700 !important;
+}
+
+div[data-baseweb="popover"] li:hover,
+div[data-baseweb="popover"] li:hover *,
+li[role="option"][aria-selected="true"],
+li[role="option"][aria-selected="true"] * {
+    background-color: #FFE066 !important;
+    color: var(--pixel-black) !important;
+}
+
+button[data-testid="stNumberInputStepDown"],
+button[data-testid="stNumberInputStepUp"] {
+    background-color: var(--bevel-light) !important;
+    color: var(--pixel-black) !important;
+    border-left: 2px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+}
+
+button[data-testid="stNumberInputStepDown"] svg,
+button[data-testid="stNumberInputStepUp"] svg {
+    fill: var(--pixel-black) !important;
+}
+
+/* =========================================================
+   TOMBOL UTAMA & TOMBOL UNDUH (Selector berlaku untuk semua wrapper)
+   ========================================================= */
+div[data-testid="stButton"] button,
+div[data-testid="stDownloadButton"] button,
+div.stButton button,
+div.stDownloadButton button {
+    background-color: var(--pixel-red) !important;
+    border: 4px solid var(--pixel-black) !important;
+    border-radius: 0 !important;
+    box-shadow:
+        inset 0 4px 0 #F87171,
+        inset 0 -4px 0 #991B1B,
+        0 4px 0 rgba(18, 19, 24, 0.25) !important;
+    padding: 0.6rem 1rem !important;
+    transition: transform 0.08s ease !important;
+}
+
+div[data-testid="stButton"] button,
+div[data-testid="stButton"] button *,
+div[data-testid="stDownloadButton"] button,
+div[data-testid="stDownloadButton"] button *,
+div.stButton button,
+div.stButton button *,
+div.stDownloadButton button,
+div.stDownloadButton button * {
+    color: #FFFFFF !important;
+    font-family: 'Silkscreen', monospace !important;
+    font-weight: 700 !important;
+    font-size: 0.82rem !important;
+}
+
+div[data-testid="stButton"] button:hover,
+div[data-testid="stDownloadButton"] button:hover,
+div.stButton button:hover,
+div.stDownloadButton button:hover {
+    background-color: var(--pixel-orange) !important;
+    box-shadow:
+        inset 0 4px 0 #FDE68A,
+        inset 0 -4px 0 #B45309,
+        0 4px 0 rgba(18, 19, 24, 0.25) !important;
+    transform: translateY(-2px) !important;
+}
+
+div[data-testid="stButton"] button:hover,
+div[data-testid="stButton"] button:hover *,
+div[data-testid="stDownloadButton"] button:hover,
+div[data-testid="stDownloadButton"] button:hover *,
+div.stButton button:hover,
+div.stButton button:hover *,
+div.stDownloadButton button:hover,
+div.stDownloadButton button:hover * {
+    color: var(--pixel-black) !important;
+}

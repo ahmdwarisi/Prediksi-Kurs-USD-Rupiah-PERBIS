@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+joblib
+plotly
+statsmodels
+scikit-learn
+matplotlib
+scipy
+openpyxl
