@@ -92,7 +92,7 @@ with st.sidebar:
     q = st.number_input("Parameter q (MA)", min_value=0, max_value=10, value=int(default_order[2]), step=1)
 
     n_forecast = st.slider("Jumlah hari kerja untuk diramalkan", min_value=1, max_value=60, value=10)
-    run_btn = st.button("🔄 Terapkan Model dan Evaluasi", type="primary", use_container_width=True)
+    st.button("🔄 Terapkan Model dan Evaluasi", type="primary", use_container_width=True)
 
 # --- HALAMAN UTAMA ---
 st.markdown("""
@@ -244,6 +244,7 @@ try:
         plot_acf(residuals, lags=max_lags, ax=axes[2], title="Correlogram (ACF)")
         plt.tight_layout()
         st.pyplot(fig_diag)
+        plt.close(fig_diag)
 
     with tab4:
         st.subheader(f"Tabel Hasil Peramalan ({n_forecast} Hari Kerja)")

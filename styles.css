@@ -1,6 +1,6 @@
 /* =========================================================
    STYLES.CSS — DESAIN PIXEL RETRO KONTRAS TINGGI
-   Seluruh kotak dan teks dipastikan tajam & nyaman dibaca mata
+   Hanya berisi aturan CSS yang aktif digunakan oleh app.py
    ========================================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
@@ -18,7 +18,6 @@
     --pixel-crimson: #B91C1C;
     --pixel-orange: #F59E28;
     --pixel-yellow: #FFE066;
-    --text-dark: #121318;
     --text-light: #FFFFFF;
 }
 
@@ -33,7 +32,7 @@
     background-position: 32px 0, 32px 0, 0 0, 0 0;
     background-size: 64px 64px;
     font-family: 'Plus Jakarta Sans', sans-serif !important;
-    color: var(--text-dark) !important;
+    color: var(--pixel-black) !important;
 }
 
 header[data-testid="stHeader"] {
@@ -41,8 +40,7 @@ header[data-testid="stHeader"] {
 }
 
 header[data-testid="stHeader"] button,
-button[data-testid="stExpandSidebarButton"],
-button[data-testid="baseButton-headerNoPadding"] {
+button[data-testid="stExpandSidebarButton"] {
     color: var(--pixel-black) !important;
     background: var(--card-cream) !important;
     border: 2px solid var(--pixel-black) !important;
@@ -61,7 +59,7 @@ button[data-testid="stExpandSidebarButton"] svg {
 }
 
 /* =========================================================
-   BANNER UTAMA (.banner) -> PAPAN NAMA PIXEL STUDIO
+   BANNER UTAMA (.banner)
    ========================================================= */
 .banner {
     background: var(--card-cream) !important;
@@ -159,10 +157,9 @@ div[data-testid="stCaptionContainer"] p {
 }
 
 /* =========================================================
-   KARTU METRIK (Latar Krem + Teks Hitam & Merah Tua)
+   KARTU METRIK (st.metric)
    ========================================================= */
-div[data-testid="stMetric"],
-div[data-testid="metric-container"] {
+div[data-testid="stMetric"] {
     background: var(--card-cream) !important;
     border: 5px solid var(--pixel-black) !important;
     border-radius: 0 !important;
@@ -195,9 +192,7 @@ div[data-testid="stMetricValue"] * {
 }
 
 /* =========================================================
-   ALERT / KOTAK INFO (st.info, st.success, st.warning, st.error)
-   PERBAIKAN UTAMA: Target wrapper luar & dalam (baseweb="notification"
-   & stAlertContainer) dengan latar KREM TERANG + TEKS HITAM PEKAT!
+   ALERT / KOTAK NOTIFIKASI (st.info, st.success, st.warning, st.error)
    ========================================================= */
 div[data-testid="stAlert"] {
     background: var(--card-cream) !important;
@@ -220,11 +215,9 @@ div[data-baseweb="notification"] {
     border-radius: 0 !important;
 }
 
-/* Seluruh teks di dalam kotak info/success/warning hitam pekat & font jelas */
 div[data-testid="stAlert"] p,
 div[data-testid="stAlert"] span,
-div[data-testid="stAlert"] div,
-div[data-testid="stAlert"] li {
+div[data-testid="stAlert"] div {
     font-family: 'Plus Jakarta Sans', sans-serif !important;
     font-size: 0.92rem !important;
     font-weight: 600 !important;
@@ -233,19 +226,17 @@ div[data-testid="stAlert"] li {
     opacity: 1 !important;
 }
 
-/* Kata tebal (seperti ARIMA(2, 1, 0) & 80:20) berwarna merah tua tegas */
 div[data-testid="stAlert"] strong,
 div[data-testid="stAlert"] b {
     font-weight: 800 !important;
     color: var(--pixel-crimson) !important;
 }
 
-/* Kode seperti `model_arima_jisdor.pkl` jelas terbaca */
 div[data-testid="stAlert"] code {
     font-family: 'Silkscreen', monospace !important;
     font-size: 0.78rem !important;
     font-weight: 700 !important;
-    background-color: #EAE5DA !important;
+    background-color: var(--bevel-light) !important;
     color: var(--pixel-black) !important;
     border: 2px solid var(--pixel-black) !important;
     padding: 0.12rem 0.4rem !important;
@@ -258,7 +249,7 @@ div[data-testid="stAlert"] svg {
 }
 
 /* =========================================================
-   4 TAB VISUALISASI (Latar langsung pada tiap tombol tab)
+   4 TAB VISUALISASI (st.tabs)
    ========================================================= */
 div[data-baseweb="tab-list"] {
     background: var(--slate-dark) !important;
@@ -281,19 +272,16 @@ button[data-baseweb="tab"] {
 }
 
 button[data-baseweb="tab"],
-button[data-baseweb="tab"] p,
-button[data-baseweb="tab"] span,
-button[data-baseweb="tab"] div {
+button[data-baseweb="tab"] * {
     font-family: 'Silkscreen', monospace !important;
     font-weight: 700 !important;
     font-size: 0.82rem !important;
-    color: #FFFFFF !important;
+    color: var(--text-light) !important;
     opacity: 1 !important;
 }
 
 button[data-baseweb="tab"]:hover,
-button[data-baseweb="tab"]:hover p,
-button[data-baseweb="tab"]:hover span {
+button[data-baseweb="tab"]:hover * {
     color: var(--pixel-yellow) !important;
 }
 
@@ -304,9 +292,7 @@ button[data-baseweb="tab"][aria-selected="true"] {
 }
 
 button[data-baseweb="tab"][aria-selected="true"],
-button[data-baseweb="tab"][aria-selected="true"] p,
-button[data-baseweb="tab"][aria-selected="true"] span,
-button[data-baseweb="tab"][aria-selected="true"] div {
+button[data-baseweb="tab"][aria-selected="true"] * {
     color: var(--pixel-crimson) !important;
 }
 
@@ -316,7 +302,7 @@ div[data-baseweb="tab-border"] {
 }
 
 /* =========================================================
-   BINGKAI PIXEL UNTUK PLOTLY, MATPLOTLIB & DATAFRAME
+   BINGKAI PLOTLY, MATPLOTLIB & DATAFRAME
    ========================================================= */
 div[data-testid="stPlotlyChart"],
 div[data-testid="stImage"],
@@ -334,7 +320,7 @@ div[data-testid="stDataFrame"] {
 }
 
 /* =========================================================
-   SIDEBAR & SEMUA WIDGET INPUT (Latar Terang -> Teks Hitam Pekat)
+   SIDEBAR & WIDGET INPUT
    ========================================================= */
 section[data-testid="stSidebar"] {
     background-color: var(--card-cream) !important;
@@ -360,7 +346,6 @@ section[data-testid="stSidebar"] label p {
     font-weight: 700 !important;
 }
 
-/* Heading h3 di Sidebar */
 section[data-testid="stSidebar"] h3 {
     background: var(--slate-dark) !important;
     border: 4px solid var(--pixel-black) !important;
@@ -379,7 +364,6 @@ section[data-testid="stSidebar"] h3 * {
     text-shadow: 2px 2px 0 var(--pixel-black) !important;
 }
 
-/* File Uploader di Sidebar */
 div[data-testid="stFileUploader"] section {
     background: #FFF7E6 !important;
     border: 3px dashed var(--pixel-black) !important;
@@ -400,21 +384,13 @@ div[data-testid="stFileUploader"] section button {
     font-size: 0.75rem !important;
 }
 
-/* Selectbox, NumberInput & Textarea */
 div[data-baseweb="select"] > div,
-div[data-baseweb="input"],
-div[data-baseweb="base-input"],
 div[data-testid="stNumberInputContainer"],
 textarea {
     background-color: #FFFFFF !important;
     color: var(--pixel-black) !important;
     border: 3px solid var(--pixel-black) !important;
     border-radius: 0 !important;
-}
-
-div[data-testid="stNumberInputContainer"] div[data-baseweb="input"],
-div[data-testid="stNumberInputContainer"] div[data-baseweb="base-input"] {
-    border: none !important;
 }
 
 div[data-baseweb="select"] *,
@@ -429,17 +405,13 @@ div[data-baseweb="select"] svg {
     fill: var(--pixel-black) !important;
 }
 
-/* Dropdown Popover (80:20, 70:30, 90:10) */
 div[data-baseweb="popover"] ul,
-div[data-baseweb="menu"],
 ul[data-testid="stSelectboxVirtualDropdown"] {
     background-color: #FFFFFF !important;
     border: 3px solid var(--pixel-black) !important;
     border-radius: 0 !important;
 }
 
-div[data-baseweb="popover"] li,
-div[data-baseweb="popover"] li *,
 li[role="option"],
 li[role="option"] * {
     background-color: #FFFFFF !important;
@@ -447,11 +419,11 @@ li[role="option"] * {
     font-weight: 700 !important;
 }
 
-div[data-baseweb="popover"] li:hover,
-div[data-baseweb="popover"] li:hover *,
+li[role="option"]:hover,
+li[role="option"]:hover *,
 li[role="option"][aria-selected="true"],
 li[role="option"][aria-selected="true"] * {
-    background-color: #FFE066 !important;
+    background-color: var(--pixel-yellow) !important;
     color: var(--pixel-black) !important;
 }
 
@@ -469,12 +441,10 @@ button[data-testid="stNumberInputStepUp"] svg {
 }
 
 /* =========================================================
-   TOMBOL UTAMA & TOMBOL UNDUH (Selector berlaku untuk semua wrapper)
+   TOMBOL UTAMA & TOMBOL UNDUH (st.button & st.download_button)
    ========================================================= */
 div[data-testid="stButton"] button,
-div[data-testid="stDownloadButton"] button,
-div.stButton button,
-div.stDownloadButton button {
+div[data-testid="stDownloadButton"] button {
     background-color: var(--pixel-red) !important;
     border: 4px solid var(--pixel-black) !important;
     border-radius: 0 !important;
@@ -489,21 +459,15 @@ div.stDownloadButton button {
 div[data-testid="stButton"] button,
 div[data-testid="stButton"] button *,
 div[data-testid="stDownloadButton"] button,
-div[data-testid="stDownloadButton"] button *,
-div.stButton button,
-div.stButton button *,
-div.stDownloadButton button,
-div.stDownloadButton button * {
-    color: #FFFFFF !important;
+div[data-testid="stDownloadButton"] button * {
+    color: var(--text-light) !important;
     font-family: 'Silkscreen', monospace !important;
     font-weight: 700 !important;
     font-size: 0.82rem !important;
 }
 
 div[data-testid="stButton"] button:hover,
-div[data-testid="stDownloadButton"] button:hover,
-div.stButton button:hover,
-div.stDownloadButton button:hover {
+div[data-testid="stDownloadButton"] button:hover {
     background-color: var(--pixel-orange) !important;
     box-shadow:
         inset 0 4px 0 #FDE68A,
@@ -515,10 +479,6 @@ div.stDownloadButton button:hover {
 div[data-testid="stButton"] button:hover,
 div[data-testid="stButton"] button:hover *,
 div[data-testid="stDownloadButton"] button:hover,
-div[data-testid="stDownloadButton"] button:hover *,
-div.stButton button:hover,
-div.stButton button:hover *,
-div.stDownloadButton button:hover,
-div.stDownloadButton button:hover * {
+div[data-testid="stDownloadButton"] button:hover * {
     color: var(--pixel-black) !important;
 }
